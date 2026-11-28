@@ -9,7 +9,8 @@
 
 ### ConfigureForwardedSettings
 
-Example Configuration in `appsettings.json`.
+Example Configuration in `appsettings.json`.  
+See [ForwardedSettings.md](./doc/ForwardedSettings.md) for settings.
 
 ```json
 {
